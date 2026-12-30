@@ -8,11 +8,11 @@ msgstr "Documento"
 
 msgctxt "field:stock.move,document_origin:"
 msgid "Document Origin"
-msgstr "Documento origen"
+msgstr "Documento de origen"
 
 msgctxt "field:stock.move,document_origin_date:"
 msgid "Document Origin Date"
-msgstr "Fecha del documento origen"
+msgstr "Fecha del documento de origen"
 
 msgctxt "field:stock.move,document_origin_party:"
 msgid "Party"
@@ -20,15 +20,15 @@ msgstr "Tercero"
 
 msgctxt "field:stock.move,document_origin_planned_date:"
 msgid "Document Origin Planned Date"
-msgstr "Fecha planeada del documento origen"
+msgstr "Fecha prevista del documento de origen"
 
 msgctxt "field:stock.move,from_warehouse_:"
 msgid "From Warehouse"
-msgstr "Desde Almacén"
+msgstr "Almacén de origen"
 
 msgctxt "field:stock.move,to_warehouse_:"
 msgid "To Warehouse"
-msgstr "A Almacén"
+msgstr "Almacén de destino"
 
 msgctxt "model:ir.action,name:act_move_in_form"
 msgid "Moves In"
@@ -98,7 +98,7 @@ msgstr "Todos"
 
 msgctxt ""
 "model:ir.action.act_window.domain,name:act_move_out_form_domain_pending"
-msgid "Pending Out"
+msgid "Pending out"
 msgstr "Movimientos de salida pendientes"
 
 msgctxt ""
@@ -129,7 +129,7 @@ msgstr "Todos"
 msgctxt ""
 "model:ir.action.act_window.domain,name:act_party_move_out_form_domain_pending"
 msgid "Pending out"
-msgstr "Movimientos de entrada pendientes"
+msgstr "Movimientos de salida pendientes"
 
 msgctxt ""
 "model:ir.action.act_window.domain,name:act_party_move_out_form_domain_pending_overdue"
