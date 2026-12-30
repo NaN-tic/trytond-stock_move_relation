@@ -103,7 +103,7 @@ msgstr "összes"
 
 msgctxt ""
 "model:ir.action.act_window.domain,name:act_move_out_form_domain_pending"
-msgid "Pending Out"
+msgid "Pending out"
 msgstr "Függőben lévő kiadás"
 
 msgctxt ""
@@ -128,14 +128,6 @@ msgstr "Bejövő készletmozgások"
 msgctxt "model:ir.ui.menu,name:menu_move_out_form"
 msgid "Moves Out"
 msgstr "Kimenő készletmozgások"
-
-msgctxt "field:stock.move,from_warehouse:"
-msgid "From Warehouse"
-msgstr "Kiinduló raktár"
-
-msgctxt "field:stock.move,to_warehouse:"
-msgid "To Warehouse"
-msgstr "Célraktár"
 
 msgctxt ""
 "model:ir.action.act_window.domain,name:act_product_move_out_form_domain_pending_overdue"
